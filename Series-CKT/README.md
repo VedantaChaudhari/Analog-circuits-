@@ -1,5 +1,5 @@
 
-# Practical 01: Series Resistor Circuit
+# Series Resistor Circuit
 
 ## Aim
 To study a series resistor circuit and verify Ohm's Law.
